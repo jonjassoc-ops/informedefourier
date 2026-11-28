@@ -26,3 +26,13 @@ git push -u origin main
 Reemplaza `[Nombre del estudiante]` en el informe y la presentación antes de entregar.
 
 
+
+## Actividad formativa 4
+
+Implementación de modulación en amplitud (AM), con simulación de ruido, atenuación y distorsión. Incluye código, dependencias, gráficas, informe Word, presentación y ZIP de entrega.
+
+- [Abrir carpeta de la Actividad 4](https://github.com/jonjassoc-ops/informedefourier/tree/main/Actividad4_AM)
+- [Código Python](https://github.com/jonjassoc-ops/informedefourier/blob/main/Actividad4_AM/simulacion_am.py)
+- [Informe Word](https://github.com/jonjassoc-ops/informedefourier/blob/main/Actividad4_AM/Informe_Actividad4_Modulacion_AM.docx)
+- [Presentación](https://github.com/jonjassoc-ops/informedefourier/blob/main/Actividad4_AM/Presentacion_Actividad4_Modulacion_AM.pptx)
+
